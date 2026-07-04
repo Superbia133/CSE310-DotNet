@@ -1,0 +1,14 @@
+C:\Users\Ejgri\Documents\Development\CSE310-DotNet\W01\FilesAndDirectories\bin\Debug\net8.0\FilesAndDirectories.exe
+C:\Users\Ejgri\Documents\Development\CSE310-DotNet\W01\FilesAndDirectories\bin\Debug\net8.0\FilesAndDirectories.deps.json
+C:\Users\Ejgri\Documents\Development\CSE310-DotNet\W01\FilesAndDirectories\bin\Debug\net8.0\FilesAndDirectories.runtimeconfig.json
+C:\Users\Ejgri\Documents\Development\CSE310-DotNet\W01\FilesAndDirectories\bin\Debug\net8.0\FilesAndDirectories.dll
+C:\Users\Ejgri\Documents\Development\CSE310-DotNet\W01\FilesAndDirectories\bin\Debug\net8.0\FilesAndDirectories.pdb
+C:\Users\Ejgri\Documents\Development\CSE310-DotNet\W01\FilesAndDirectories\obj\Debug\net8.0\FilesAndDirectories.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Ejgri\Documents\Development\CSE310-DotNet\W01\FilesAndDirectories\obj\Debug\net8.0\FilesAndDirectories.AssemblyInfoInputs.cache
+C:\Users\Ejgri\Documents\Development\CSE310-DotNet\W01\FilesAndDirectories\obj\Debug\net8.0\FilesAndDirectories.AssemblyInfo.cs
+C:\Users\Ejgri\Documents\Development\CSE310-DotNet\W01\FilesAndDirectories\obj\Debug\net8.0\FilesAndDirectories.csproj.CoreCompileInputs.cache
+C:\Users\Ejgri\Documents\Development\CSE310-DotNet\W01\FilesAndDirectories\obj\Debug\net8.0\FilesAndDirectories.dll
+C:\Users\Ejgri\Documents\Development\CSE310-DotNet\W01\FilesAndDirectories\obj\Debug\net8.0\refint\FilesAndDirectories.dll
+C:\Users\Ejgri\Documents\Development\CSE310-DotNet\W01\FilesAndDirectories\obj\Debug\net8.0\FilesAndDirectories.pdb
+C:\Users\Ejgri\Documents\Development\CSE310-DotNet\W01\FilesAndDirectories\obj\Debug\net8.0\FilesAndDirectories.genruntimeconfig.cache
+C:\Users\Ejgri\Documents\Development\CSE310-DotNet\W01\FilesAndDirectories\obj\Debug\net8.0\ref\FilesAndDirectories.dll
