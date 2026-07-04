@@ -1,0 +1,14 @@
+C:\Users\Ejgri\Documents\Development\CSE310-DotNet\W01\HelloWorld\bin\Debug\net8.0\HelloWorld.exe
+C:\Users\Ejgri\Documents\Development\CSE310-DotNet\W01\HelloWorld\bin\Debug\net8.0\HelloWorld.deps.json
+C:\Users\Ejgri\Documents\Development\CSE310-DotNet\W01\HelloWorld\bin\Debug\net8.0\HelloWorld.runtimeconfig.json
+C:\Users\Ejgri\Documents\Development\CSE310-DotNet\W01\HelloWorld\bin\Debug\net8.0\HelloWorld.dll
+C:\Users\Ejgri\Documents\Development\CSE310-DotNet\W01\HelloWorld\bin\Debug\net8.0\HelloWorld.pdb
+C:\Users\Ejgri\Documents\Development\CSE310-DotNet\W01\HelloWorld\obj\Debug\net8.0\HelloWorld.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Ejgri\Documents\Development\CSE310-DotNet\W01\HelloWorld\obj\Debug\net8.0\HelloWorld.AssemblyInfoInputs.cache
+C:\Users\Ejgri\Documents\Development\CSE310-DotNet\W01\HelloWorld\obj\Debug\net8.0\HelloWorld.AssemblyInfo.cs
+C:\Users\Ejgri\Documents\Development\CSE310-DotNet\W01\HelloWorld\obj\Debug\net8.0\HelloWorld.csproj.CoreCompileInputs.cache
+C:\Users\Ejgri\Documents\Development\CSE310-DotNet\W01\HelloWorld\obj\Debug\net8.0\HelloWorld.dll
+C:\Users\Ejgri\Documents\Development\CSE310-DotNet\W01\HelloWorld\obj\Debug\net8.0\refint\HelloWorld.dll
+C:\Users\Ejgri\Documents\Development\CSE310-DotNet\W01\HelloWorld\obj\Debug\net8.0\HelloWorld.pdb
+C:\Users\Ejgri\Documents\Development\CSE310-DotNet\W01\HelloWorld\obj\Debug\net8.0\HelloWorld.genruntimeconfig.cache
+C:\Users\Ejgri\Documents\Development\CSE310-DotNet\W01\HelloWorld\obj\Debug\net8.0\ref\HelloWorld.dll
